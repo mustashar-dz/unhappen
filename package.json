@@ -1,0 +1,14 @@
+{
+  "name": "unhappen",
+  "version": "1.0.0",
+  "description": "Undo for coding agents: take back any one step, shell commands included, and keep the work that came after",
+  "type": "module",
+  "bin": { "unhappen": "cli/unhappen.mjs" },
+  "files": ["cli", "skills", "hooks"],
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "keywords": ["undo", "rewind", "restore", "checkpoint", "snapshot", "backup", "recovery", "claude-code", "coding-agent", "agent-skills"],
+  "repository": "github:mustashar-dz/unhappen",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
