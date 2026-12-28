@@ -1,0 +1,6 @@
+{
+  "name": "mustashar-unhappen",
+  "description": "Undo for coding agents, from Mustashar",
+  "owner": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "plugins": [{ "name": "unhappen", "source": "./", "description": "Take back any step of a coding agent, shell commands and subagents included" }]
+}

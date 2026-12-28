@@ -1,0 +1,9 @@
+{
+  "name": "unhappen",
+  "version": "1.0.0",
+  "description": "Undo for coding agents: keeps a copy of your files before every step, shell commands and subagents included, and takes out any one step while keeping later work",
+  "author": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "homepage": "https://github.com/mustashar-dz/unhappen",
+  "license": "MIT",
+  "keywords": ["undo", "rewind", "restore", "checkpoint", "snapshot", "backup", "recovery", "coding-agent"]
+}
